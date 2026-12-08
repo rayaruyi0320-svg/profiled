@@ -1,3 +1,13 @@
-# Prototype
+# PROFILEd — Interactive Prototype
 
-[PROFILEd_public_demo.html](PROFILEd_public_demo.html) is a self-contained interaction demo. Download and open it in a modern browser. Its values are synthetic and anonymous; no real participant responses, credentials, or AI calls are included.
+## Ver8
+
+[Launch the interactive prototype](https://rayaruyi0320-svg.github.io/profiled/)
+
+Ver8 is the current public prototype of PROFILEd, a trace-based generative digital profile system.
+
+The prototype enables interactive exploration of survey-based digital portraits, participant connections, contextual responses, and computational visual mappings.
+
+It runs entirely in the browser using predefined data and does not require a backend or AI service.
+
+The implementation is located in `ver8/`.

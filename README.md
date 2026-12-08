@@ -1,42 +1,61 @@
 # PROFILEd
 
-**An independent research and interaction-design project about authorship, disclosure, and control in generative identity systems.**
+**An interactive, trace-based generative digital profile system**
 
-![Synthetic PROFILEd demo showing a human-authored visual mapping](assets/PROFILEd-synthetic-demo-preview.png)
+[Launch Live Demo — Ver8](https://rayaruyi0320-svg.github.io/profiled/)
 
-**View the current prototype:** [Download the self-contained HTML demo](prototype/PROFILEd_public_demo.html) and open it in a browser. The controls switch between Human, Shared, and System decision modes and let visitors change example values.
+## Overview
 
-## The question
+PROFILEd explores how digital profiles can represent people beyond conventional demographic labels, fixed personality categories, and superficial self-descriptions.
 
-Static profiles compress people into fixed fields. A generative profile can express more context and change over time, but it also raises a harder question: who decides which parts of a person are represented, and how? PROFILEd studies the difference between human-defined rules, human–AI collaboration, and algorithm-led selection. Its visuals are *digital impressions*, not claims to a person's complete or “true” identity.
+Rather than reducing individuals to predefined identities, PROFILEd translates contextual self-reported experiences, preferences, memories, relationships, and changes into interactive generative visual representations.
 
-## Research and design process
+The project investigates how computational media can preserve the complexity of individual experiences while revealing meaningful similarities, differences, and opportunities for conversation between people.
 
-1. **Frame the control models.** I created three early prototypes using a shared visual vocabulary so that the distribution of decision-making, rather than an unrelated visual style, was the main variable.
-2. **Ask about context and disclosure.** I designed a branching Qualtrics guided self-interview with scenario questions, follow-ups, and participant-controlled sharing choices.
-3. **Translate responses into rules.** I mapped structured answers to visual behavior and kept the original wording and mapping parameters auditable in the local research workbench.
-4. **Make comparison evidence-based.** Later JavaScript prototypes let viewers explore individual profiles and compare two profiles. Connections appear only for exact shared values, explicitly shared options, or explicitly shared reasons. They are not compatibility scores or inferred similarities.
-5. **Iterate from feedback.** Testing informed the move from separate visual concepts toward a unified interaction system, with a proposed input → structured data → rules → dynamic feedback pipeline.
+## Design Principles
 
-## Interaction details
+- **Multiple Selves:** Represent different self-perspectives, including actual, desired, expected, reflected, private, feared, and becoming selves.
+- **Trace-Based Representation:** Treat situated, self-reported experiences as the fundamental units of representation rather than inferring hidden personality traits.
+- **Visual Grammar:** Translate participant responses into visual structures through explicit computational mapping rules.
+- **Meaningful Connections:** Make specific similarities and differences between individuals inspectable.
+- **Traceability:** Connect generative visual elements back to their original questions, responses, and contexts.
+- **Participant Agency:** Consider participant-defined visibility, foregrounding, comparison, and conversation permissions.
 
-- A profile opens as a constellation assembled from topic-level visuals; viewers can move from the overview to the underlying response, visual mapping, and parameters.
-- Comparison keeps both profiles visible and lets viewers filter connection types and inspect the source evidence behind a link.
-- Missing or unmapped answers are shown as such rather than filled with invented visuals.
-- The research explores plural and revisable representations, including what a person chooses to show and what remains unseen.
+## Current Prototype — Ver8
 
-## My role and tools
+The current prototype is a browser-based interactive visual system developed from survey responses.
 
-I defined the research question, designed the survey and interaction framework, developed visual mappings, built Processing and JavaScript/p5.js prototypes, and reviewed outputs against source responses. Tools and methods include Qualtrics, Processing, JavaScript, p5.js, HTML/CSS, generative systems, and qualitative analysis.
+Visitors can explore generative digital portraits, navigate individual experiences, inspect connections between participants, and examine the relationships between source responses and visual mapping rules.
 
-## Status and publication boundary
+The current implementation uses a predefined dataset and computational mapping system. It does not require a backend or live AI integration.
 
-This is an **ongoing research prototype**, not a deployed AI identity service. The public repository includes a [self-contained public demo](prototype/PROFILEd_public_demo.html) that can be downloaded and opened in a browser. It explores Human, Shared, and System control modes with synthetic, anonymous values and makes no AI calls. The latest local research workbench contains participant responses and comparison previews that have **not** been cleared for public release; it is intentionally not uploaded here. AI and database integration are a roadmap, not a current feature.
+## Technical Implementation
 
-## Latest local prototype source
+- p5.js
+- JavaScript
+- HTML / CSS
+- Survey-based data processing
+- Procedural visual generation
+- Particle-based visualization
+- Computational mapping algorithms
+- Interactive data exploration
 
-[Ver7 source archive](prototype/ver7/) contains the interactive-sky interface and reusable visualization rules shown in the latest research review. It excludes participant data and generated portraits and therefore is not a runnable public demo; the synthetic demo above remains available.
+Current workflow:
 
-## Runnable ver8 demo
+Survey → Response Data → Computational Mapping → Generative Visual Profiles → Interactive Exploration
 
-[Ver8 letter-alias demo](prototype/ver8/) includes the response catalogue and precomputed portraits. Download this repository, then open `prototype/ver8/index.html` in a browser. No installation or server is required. Participants use letter aliases A–N; narrative answers are retained. Ver7 remains unchanged as a source archive.
+## Future Development
+
+Future research explores ongoing AI-mediated conversations, evolving personal trace databases, participant-controlled interpretation, and connections between browser-based profiles and interactive physical installations.
+
+AI integration and backend development are not part of the current public prototype.
+
+## Author
+
+Raya Yi Ru
+
+Independent Study — Interactive Media Explorations
+
+Duke University · Fall 2026
+
+[Portfolio](https://rayaruyi.com)
